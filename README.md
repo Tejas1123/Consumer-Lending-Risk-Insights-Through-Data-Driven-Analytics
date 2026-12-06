@@ -27,17 +27,6 @@
 <a id="video"></a>
 <h2 align="center">🎬 Credit Risk Analysis: What Drives Loan Default?</h2>
 
-<p align="center">A 90-second walkthrough of the data, findings, tests and lending recommendations.</p>
-
-<!-- VIDEO: drag Credit-Risk-Analysis-What-Drives-Loan-Default.mp4 here on GitHub and
-     replace the line below with the link GitHub gives you -->
-VIDEO_LINK_HERE
-
-<p align="center">
-  <a href="reports/video/Credit-Risk-Analysis-What-Drives-Loan-Default.mp4" title="Credit Risk Analysis: What Drives Loan Default? (video)"><img src="reports/video/brag.jpg" width="720" alt="Credit Risk Analysis: What Drives Loan Default? (video)" title="Credit Risk Analysis: What Drives Loan Default? (video)" /></a>
-  <br />
-  <sub>▶ Click to open the full video</sub>
-</p>
 
 ## At a glance
 
@@ -219,6 +208,4 @@ node build_presentation.js
 - **Music in the video:** "Happy Beats / Business Moves Vol. 12" by Sascha Ende (ende.app), licensed CC BY 4.0.
 - **Data:** Home Credit loan application data (public dataset; not included in this repository).
 
-## Author
 
-**Yuvraj Bidarkote** · [github.com/Yuvi-007](https://github.com/Yuvi-007)
