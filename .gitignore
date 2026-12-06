@@ -1,0 +1,15 @@
+# data files are too big for github, so skip them
+data/
+*.csv
+
+# our private python space, anyone can recreate it
+.venv/
+
+# junk files python and jupyter make by themselves
+__pycache__/
+.ipynb_checkpoints/
+# node packages for building the presentation, anyone can reinstall them with npm install
+node_modules/
+
+# hyperframes video source (scenes, music copy, check reports); only the rendered outputs get committed
+reports/video/composition/
